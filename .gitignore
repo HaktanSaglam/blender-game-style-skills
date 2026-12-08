@@ -1,0 +1,9 @@
+_wip/
+.DS_Store
+__pycache__/
+*.blend1
+.env*
+*.keystore
+*.p12
+CLAUDE.md
+NOTES.md
