@@ -10,7 +10,7 @@ A hand-knitted toy: rows of V-shaped stitches with dark gaps between the yarn, s
 ## Render it
 
 ```bash
-K=~/.claude/skills/game-style-kit/scripts   # wherever the kit skill is installed
+K=<this skill folder>/../game-style-kit/scripts   # the kit is installed next to this skill
 blender -b --factory-startup -noaudio --python $K/styles.py -- model.glb out knit 640
 ```
 Gallery image: `docs/gallery/bear/knit.png` in the repo.

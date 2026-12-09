@@ -10,7 +10,7 @@ Few polygons, every face one flat colour, so the facets themselves are the style
 ## Render it
 
 ```bash
-K=~/.claude/skills/game-style-kit/scripts   # wherever the kit skill is installed
+K=<this skill folder>/../game-style-kit/scripts   # the kit is installed next to this skill
 blender -b --factory-startup -noaudio --python $K/styles.py -- model.glb out lowpoly 640
 ```
 Gallery image: `docs/gallery/bear/lowpoly.png` in the repo.

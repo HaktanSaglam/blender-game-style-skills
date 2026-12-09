@@ -10,7 +10,7 @@ Fifth-generation console 3D: low resolution, wobbly snapped vertices, nearest-ne
 ## Render it
 
 ```bash
-K=~/.claude/skills/game-style-kit/scripts   # wherever the kit skill is installed
+K=<this skill folder>/../game-style-kit/scripts   # the kit is installed next to this skill
 blender -b --factory-startup -noaudio --python $K/styles.py -- model.glb out ps1 640
 ```
 Gallery image: `docs/gallery/bear/ps1.png` in the repo.
