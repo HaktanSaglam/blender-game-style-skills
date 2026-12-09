@@ -1,0 +1,14 @@
+{
+  "name": "blender-game-style-skills",
+  "description": "Agent Skills for rendering 3D models in game art styles with Blender",
+  "owner": {
+    "name": "HaktanSaglam"
+  },
+  "plugins": [
+    {
+      "name": "blender-game-style-skills",
+      "source": "./",
+      "description": "14 game art style skills + a shared headless-Blender render kit"
+    }
+  ]
+}

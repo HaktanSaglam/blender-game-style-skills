@@ -1,0 +1,8 @@
+{
+  "name": "blender-game-style-skills",
+  "description": "Render 3D models in 14 game art styles (toon, voxel, clay, PS1, knit, hologram...) with headless Blender",
+  "author": { "name": "HaktanSaglam" },
+  "homepage": "https://github.com/HaktanSaglam/blender-game-style-skills",
+  "license": "MIT",
+  "keywords": ["blender", "game-art", "toon", "voxel", "rendering"]
+}

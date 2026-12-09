@@ -1,9 +1,10 @@
-# Game Style Skills
+# Blender Game Style Skills
 
-**Agent skills for game art styles.** Each skill teaches an AI coding agent (Claude Code,
-Codex, any agent that reads `SKILL.md`) one look: what sells it, how to model for it, a
-tested headless-Blender render recipe, how to rebuild it in a game engine and the pitfalls
-we hit. One shared kit renders any `.glb` in all of them.
+**Agent Skills that teach Claude Code, Codex, Gemini CLI and Cursor to render 3D models in
+14 game art styles with Blender.** One skill per style (toon, voxel, clay, PS1, knit,
+hologram...), each with what sells the look, how to model for it, a tested headless-Blender
+recipe, how to rebuild it in Unity or Godot and the pitfalls we hit. A shared kit skill
+renders any `.glb` in all of them.
 
 ![The same teddy bear in 15 looks](docs/gallery/bear_styles.png)
 
@@ -44,12 +45,25 @@ nearest-neighbour texels, mono accent turns it grey and keeps the bear pink.
 
 ## Install
 
-```bash
-git clone https://github.com/HaktanSaglam/game-style-skills
-# Claude Code (all projects):
-cp -r game-style-skills/skills/* ~/.claude/skills/
-# Codex / other agents: copy skills/* into the folder your agent loads skills from
+Install all 15 folders: each style skill calls the shared `game-style-kit` next to it.
+
+**Claude Code** (as a plugin):
+
+```text
+/plugin marketplace add HaktanSaglam/blender-game-style-skills
+/plugin install blender-game-style-skills@blender-game-style-skills
 ```
+
+**Codex, Gemini CLI, Cursor, Claude Code and other agents** (with the
+[skills](https://github.com/vercel-labs/skills) installer):
+
+```bash
+npx skills add HaktanSaglam/blender-game-style-skills -g          # pick your agents
+npx skills add HaktanSaglam/blender-game-style-skills -g -a codex # or name one
+```
+
+**By hand:** copy `skills/*` into your agent's skills folder (`~/.claude/skills/`,
+`~/.agents/skills/` for Codex).
 
 Needs [Blender](https://www.blender.org/) 4.2+ (tested on 5.2) on the command line.
 Then ask your agent: *"render model.glb in the toon and voxel styles"* or *"make this prop
