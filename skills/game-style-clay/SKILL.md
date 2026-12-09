@@ -10,7 +10,7 @@ Hand-pressed plasticine: lumpy silhouettes, soft thumb dents, faint fingerprint 
 ## Render it
 
 ```bash
-K=~/.claude/skills/game-style-kit/scripts   # wherever the kit skill is installed
+K=<this skill folder>/../game-style-kit/scripts   # the kit is installed next to this skill
 blender -b --factory-startup -noaudio --python $K/styles.py -- model.glb out clay 640
 ```
 Gallery image: `docs/gallery/bear/clay.png` in the repo.

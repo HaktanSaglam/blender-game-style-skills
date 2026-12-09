@@ -10,7 +10,7 @@ A model folded from coloured paper: flat facets with pale fold creases, slightly
 ## Render it
 
 ```bash
-K=~/.claude/skills/game-style-kit/scripts   # wherever the kit skill is installed
+K=<this skill folder>/../game-style-kit/scripts   # the kit is installed next to this skill
 blender -b --factory-startup -noaudio --python $K/styles.py -- model.glb out paper 640
 ```
 Gallery image: `docs/gallery/bear/paper.png` in the repo.

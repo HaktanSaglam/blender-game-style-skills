@@ -10,7 +10,7 @@ Flat colour in two or three hard light bands with a dark ink outline: the cartoo
 ## Render it
 
 ```bash
-K=~/.claude/skills/game-style-kit/scripts   # wherever the kit skill is installed
+K=<this skill folder>/../game-style-kit/scripts   # the kit is installed next to this skill
 blender -b --factory-startup -noaudio --python $K/styles.py -- model.glb out toon 640
 ```
 Gallery image: `docs/gallery/bear/toon.png` in the repo.

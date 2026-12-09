@@ -10,7 +10,7 @@ Two inks only, ink and paper, with an ordered dither for every grey: Return of t
 ## Render it
 
 ```bash
-K=~/.claude/skills/game-style-kit/scripts   # wherever the kit skill is installed
+K=<this skill folder>/../game-style-kit/scripts   # the kit is installed next to this skill
 blender -b --factory-startup -noaudio --python $K/styles.py -- model.glb out onebit 640
 ```
 Gallery image: `docs/gallery/bear/onebit.png` in the repo.
