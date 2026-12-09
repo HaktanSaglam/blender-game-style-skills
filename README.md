@@ -1,15 +1,20 @@
 # Blender Game Style Skills
 
-**Agent Skills that teach Claude Code, Codex, Gemini CLI and Cursor to render 3D models in
-14 game art styles with Blender.** One skill per style (toon, voxel, clay, PS1, knit,
-hologram...), each with what sells the look, how to model for it, a tested headless-Blender
-recipe, how to rebuild it in Unity or Godot and the pitfalls we hit. A shared kit skill
-renders any `.glb` in all of them.
+**Give your AI agent one 3D model and see it in 14 game art styles, without remodelling or
+repainting anything.** The same `.glb` comes out as toon, clay, knit, voxel, PS1, hologram
+and more. The agent restyles a copy in Blender (materials, lighting, post effects; voxel, clay
+and plush also rebuild the copy's mesh) and renders an image per style, so your original file
+stays untouched. Use it to pick the look of your game before you build every asset for it.
+
+Works with Claude Code, Codex, Gemini CLI, Cursor and any agent that reads `SKILL.md`. One
+skill per style says what sells that look, how to model new assets for it, the tested
+headless-Blender recipe, how to rebuild it in Unity or Godot, and the pitfalls we hit. A
+shared kit skill holds the render script.
 
 ![The same teddy bear in 15 looks](docs/gallery/bear_styles.png)
 
-*Same model, same colours, same backdrop: only the style changes. Top to bottom, left to
-right: as-is, toon, sketch, halftone, 1-bit / clay, plush, knit, papercraft, cardboard /
+*One model, never edited by hand: same colours, same backdrop, only the style changes.
+Top to bottom, left to right: as-is, toon, sketch, halftone, 1-bit / clay, plush, knit, papercraft, cardboard /
 low poly, voxel, PS1, mono accent, hologram.*
 
 ## The styles
